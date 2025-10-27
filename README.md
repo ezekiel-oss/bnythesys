@@ -1,6 +1,6 @@
 # C1 App Template
 
-Template repository for a generative UI app, powered by [C1 by Thesys](https://thesys.dev), and bootstrapped with `create-next-app`
+Template repository for a generative UI app, powered by [C1 by Thesys](https://thesys.dev), and bootstrapped with `[create-next-app](https://console.thesys.dev/playground?sid=uIxn8EeojXRSfYyThGRcN)`
 
 [![Built with Thesys](https://thesys.dev/built-with-thesys-badge.svg)](https://thesys.dev)
 
